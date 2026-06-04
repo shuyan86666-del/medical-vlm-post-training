@@ -1,0 +1,55 @@
+{
+  "checked_at": "2026-06-04T07:13:00.570354+00:00",
+  "python": {
+    "executable": "C:\\ProgramData\\miniconda3\\python.exe",
+    "version": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "nvidia_smi": {
+    "available": false,
+    "returncode": null,
+    "stdout": "",
+    "stderr": "nvidia-smi not found"
+  },
+  "cuda": {
+    "available": false,
+    "error": "ModuleNotFoundError(\"No module named 'torch'\")"
+  },
+  "packages": {
+    "torch": {
+      "available": false,
+      "version": null,
+      "error": "ModuleNotFoundError(\"No module named 'torch'\")"
+    },
+    "transformers": {
+      "available": false,
+      "version": null,
+      "error": "ModuleNotFoundError(\"No module named 'transformers'\")"
+    },
+    "peft": {
+      "available": false,
+      "version": null,
+      "error": "ModuleNotFoundError(\"No module named 'peft'\")"
+    },
+    "trl": {
+      "available": false,
+      "version": null,
+      "error": "ModuleNotFoundError(\"No module named 'trl'\")"
+    },
+    "datasets": {
+      "available": false,
+      "version": null,
+      "error": "ModuleNotFoundError(\"No module named 'datasets'\")"
+    },
+    "qwen_vl_utils": {
+      "available": false,
+      "version": null,
+      "error": "ModuleNotFoundError(\"No module named 'qwen_vl_utils'\")"
+    },
+    "flash_attn": {
+      "available": false,
+      "version": null,
+      "error": "ModuleNotFoundError(\"No module named 'flash_attn'\")"
+    }
+  }
+}

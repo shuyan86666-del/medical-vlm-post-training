@@ -1,0 +1,66 @@
+### Day 1 placeholder config.
+### Confirm exact compatibility with the installed LLaMA-Factory version before training.
+
+### model
+model_name_or_path: /root/yijia-tmp/models/Qwen2.5-VL-3B-Instruct
+trust_remote_code: true
+image_max_pixels: 262144
+video_max_pixels: 16384
+
+### method
+stage: sft
+do_train: true
+finetuning_type: lora
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.05
+lora_target: all
+### Optional vision/language freezing keys are version-sensitive in LLaMA-Factory.
+### Confirm with `llamafactory-cli train ...` help or a smoke run before enabling.
+# freeze_vision_tower: true
+# freeze_multi_modal_projector: true
+# freeze_language_model: false
+
+### dataset
+dataset: cxr_vqa_train_15k
+dataset_dir: /root/yijia-tmp/medical-vlm-cxr-vqa-post-training/data_processed/llamafactory
+media_dir: /root/yijia-tmp/datasets/Medical-CXR-VQA/images
+template: qwen2_vl
+cutoff_len: 2048
+overwrite_cache: true
+preprocessing_num_workers: 8
+dataloader_num_workers: 4
+
+### output
+output_dir: /root/yijia-tmp/medical-vlm-cxr-vqa-post-training/experiments/qwen25vl_3b_lora_sft_15k
+logging_steps: 10
+save_steps: 500
+plot_loss: true
+overwrite_output_dir: true
+save_only_model: false
+report_to: none
+
+### train
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+learning_rate: 8.0e-5
+num_train_epochs: 2.0
+lr_scheduler_type: cosine
+warmup_ratio: 0.03
+bf16: true
+ddp_timeout: 180000000
+resume_from_checkpoint: null
+
+### eval
+### Keep held-out eval generation separate from training-time validation to avoid confusion.
+### The fixed 500 held-out VQA eval should be run by an explicit inference/evaluation script.
+# val_size: 0.02
+# per_device_eval_batch_size: 1
+# eval_strategy: steps
+# eval_steps: 500
+
+### TODO after Day 2
+### - Confirm dataset name in dataset_info.json.
+### - Confirm exact split file points to fixed 15k train only.
+### - Confirm no eval images leak into train.
+### - Tune LoRA rank, grad accumulation, image_max_pixels and cutoff_len after smoke logs.

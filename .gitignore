@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environments
+.venv/
+venv/
+env/
+
+# Large local data and artifacts
+data_raw/*
+data_processed/*
+experiments/*
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Keep directory placeholders
+!data_raw/.gitkeep
+!data_processed/.gitkeep
+!experiments/.gitkeep
+
+# Reports are usually lightweight and useful for project review.
+
