@@ -1,0 +1,54 @@
+{
+  "input": "C:\\Users\\Lenovo\\Desktop\\服务器传递codex的文件\\qwen25vl_3b_lora_smoke_eval_50_outputs.jsonl",
+  "rows": 50,
+  "exact_match": 0.5,
+  "relaxed_accuracy": 0.54,
+  "yes_no_accuracy": 0.7576,
+  "question_type_grouped": {
+    "view": {
+      "rows": 8,
+      "exact_match": 1.0,
+      "relaxed_accuracy": 1.0,
+      "yes_no_accuracy": 1.0
+    },
+    "presence": {
+      "rows": 18,
+      "exact_match": 0.7778,
+      "relaxed_accuracy": 0.7778,
+      "yes_no_accuracy": 0.7778
+    },
+    "location": {
+      "rows": 5,
+      "exact_match": 0.0,
+      "relaxed_accuracy": 0.4,
+      "yes_no_accuracy": null
+    },
+    "level": {
+      "rows": 5,
+      "exact_match": 0.0,
+      "relaxed_accuracy": 0.0,
+      "yes_no_accuracy": null
+    },
+    "abnormality": {
+      "rows": 12,
+      "exact_match": 0.25,
+      "relaxed_accuracy": 0.25,
+      "yes_no_accuracy": 0.4286
+    },
+    "type": {
+      "rows": 2,
+      "exact_match": 0.0,
+      "relaxed_accuracy": 0.0,
+      "yes_no_accuracy": null
+    }
+  },
+  "hallucination_flags": {
+    "status": "placeholder",
+    "planned_flags": [
+      "normal_image_predicted_abnormal",
+      "unsupported_finding",
+      "unsupported_body_location",
+      "overconfident_diagnosis"
+    ]
+  }
+}

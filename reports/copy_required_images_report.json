@@ -1,0 +1,12 @@
+{
+  "manifest": "data_processed/required_images_15k_500.txt",
+  "source_root": "E:\\BaiduNetdiskDownload\\mimic_cxr_p19",
+  "dest_root": "D:\\BaiduNetdiskDownload\\mimic_cxr_required_15k_500",
+  "dry_run": false,
+  "requested_images": 4238,
+  "copied": 4238,
+  "already_exists": 0,
+  "missing": 0,
+  "failed": [],
+  "missing_examples": []
+}

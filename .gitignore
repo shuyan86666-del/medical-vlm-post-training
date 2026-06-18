@@ -16,6 +16,20 @@ experiments/*
 *.bin
 *.pt
 *.pth
+*.tar.gz
+*.zip
+*.7z
+
+# Private/local-only artifacts for public release preparation
+private_artifacts/
+public_artifacts/
+
+# Medical data and potentially sensitive generated outputs
+reports/*outputs*.jsonl
+reports/*cases*.jsonl
+reports/*badcase*.json
+reports/*report_grounded*.json
+reports/*alignment*.json
 
 # Keep directory placeholders
 !data_raw/.gitkeep
@@ -23,4 +37,3 @@ experiments/*
 !experiments/.gitkeep
 
 # Reports are usually lightweight and useful for project review.
-
